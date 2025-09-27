@@ -7,6 +7,7 @@
     - [Founding DevOps Engineer](https://www.linkedin.com/jobs/view/4281096509/) (GPU orchestration, SLURM, Kubernetes, distributed systems)
     - [Software Engineers](https://www.linkedin.com/jobs/view/4265460789/) - (building reliable SDKs for large-scale AI in Rust + Python)
 - 🌱 I’m currently learning how to be the best recruiter in the AI industry, open to any book recommendations 📚
+-  ⚡ Fun fact: I love fashion, bodybuilding and spending quality family time 🤍
 - 📫 Reach out if you’re building the future of AI (or want to!)
 
 <!--
