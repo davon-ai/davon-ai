@@ -2,12 +2,10 @@
 - Recruiter who speaks engineer 🛠️ → AI Agents, LLMs, ML Infra
 - ⚡ Passion for open-source, hackathons & scaling research to prod
 - 🚀 Roles I'm recruiting for:
-    - [AI Agent Engineers](https://www.linkedin.com/jobs/view/4289498371/?trk=mcm) (CrewAI, LangGraph, Smol Agents, custom frameworks)
-    - [ML / MLOps / Infra Engineers](https://www.linkedin.com/jobs/view/4295898591/) (scaling training, inference, and deployment)
-    - [Founding DevOps Engineer](https://www.linkedin.com/jobs/view/4281096509/) (GPU orchestration, SLURM, Kubernetes, distributed systems)
+    - [DevOps Engineering Lead - ML Infrastructure](https://www.linkedin.com/jobs/view/4318413362?pathWildcard=4318413362&trk=mcm) (GPU orchestration, SLURM, Kubernetes, distributed systems, building + deploying B2B software)
     - [Software Engineers](https://www.linkedin.com/jobs/view/4265460789/) - (building reliable SDKs for large-scale AI in Rust + Python)
 - 🌱 I’m currently learning how to be the best recruiter in the AI industry, open to any book recommendations or youtube videos 📚
--  ⚡ Fun fact: I love fashion, bodybuilding and spending quality family time 🤍
+-  ⚡ Fun fact: I love fashion, bodybuilding and quality family time 🤍
 - 📫 Reach out if you’re building the future of AI (or want to!)
 
 <!--
