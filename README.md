@@ -3,9 +3,10 @@
 - ⚡ Passion for open-source, hackathons & scaling research to prod
 - 🚀 Roles I'm recruiting for:
     - [DevOps Engineering Lead - ML Infrastructure](https://www.linkedin.com/jobs/view/4318413362?pathWildcard=4318413362&trk=mcm) (GPU orchestration, SLURM, Kubernetes, distributed systems, building + deploying B2B software)
+    - [Lead Frontend Engineer - AI Agentic Systems](https://www.linkedin.com/jobs/view/4333006688/)(Someone with strong product taste who loves building beautiful, delightful interfaces using Typescript + React)
     - [Software Engineers](https://www.linkedin.com/jobs/view/4265460789/) - (building reliable SDKs for large-scale AI in Rust + Python)
 - 🌱 I’m currently learning how to be the best recruiter in the AI industry, open to any book recommendations or youtube videos 📚
--  ⚡ Fun fact: I love fashion, bodybuilding and quality family time 🤍
+-  ⚡ Fun fact: I love fashion, bodybuilding and quality family time 🤍🐶🐱
 - 📫 Reach out if you’re building the future of AI (or want to!)
 
 <!--
